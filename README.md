@@ -2,7 +2,7 @@
 
 A question-answering service over a small regulatory corpus. It answers only from passages the
 requester's role may read and that are in force on the date asked about, cites one passage
-verbatim, and otherwise refuses in one of two distinct ways.
+verbatim, and otherwise refuses in one of two distinct ways
 
 ```
 POST /ask      {id, question, role, as_of}  ->  {id, status, answer, citations: [{doc_id, section, quote}]}
